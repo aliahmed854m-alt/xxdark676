@@ -1,0 +1,45 @@
+سيرفرات المانيا 
+
+servers: {
+      "1": "wss://fra-c.wormate.io:32053/wormy",
+      "2": "wss://fra-c.wormate.io:32609/wormy",
+      "3": "wss://fra-c.wormate.io:32103/wormy",
+      "4": "wss://fra-c.wormate.io:32064/wormy",
+      "5": "wss://fra-c.wormate.io:32708/wormy",
+      "6": "wss://fra-c.wormate.io:32026/wormy",
+      "7": "wss://fra-c.wormate.io:32285/wormy",
+      "8": "wss://fra-c.wormate.io:32017/wormy",
+      "9": "wss://fra-c.wormate.io:32044/wormy",
+      "10": "wss://fra-c.wormate.io:32095/wormy",
+      "11": "wss://fra-c.wormate.io:31845/wormy",
+      "12": "wss://fra-c.wormate.io:30956/wormy",
+      "13": "wss://fra-c.wormate.io:32567/wormy",
+      "14": "wss://fra-c.wormate.io:31886/wormy",
+      "15": "wss://fra-c.wormate.io:31403/wormy",
+      "16": "wss://fra-c.wormate.io:30501/wormy",
+      "17": "wss://fra-c.wormate.io:32196/wormy",
+      "18": "wss://fra-c.wormate.io:32625/wormy",
+      "19": "wss://fra-c.wormate.io:30201/wormy",
+      "20": "wss://fra-c.wormate.io:30988/wormy"
+    }
+  },
+
+سيرفرات فرنسا 
+servers: {
+      "1": "wss://fra-c.wormate.io:32053/wormy",
+      "2": "wss://fra-c.wormate.io:32609/wormy",
+      "3": "wss://fra-c.wormate.io:32103/wormy",
+      "4": "wss://fra-c.wormate.io:32064/wormy",
+      "5": "wss://fra-c.wormate.io:32708/wormy",
+      "6": "wss://fra-c.wormate.io:32026/wormy",
+      "7": "wss://fra-c.wormate.io:32285/wormy",
+      "8": "wss://fra-c.wormate.io:32017/wormy",
+      "9": "wss://fra-c.wormate.io:32044/wormy",
+      "10": "wss://fra-c.wormate.io:32095/wormy",
+      "11": "wss://fra-c.wormate.io:31845/wormy",
+      "12": "wss://fra-c.wormate.io:30956/wormy",
+      "13": "wss://fra-c.wormate.io:32567/wormy",
+      "14": "wss://fra-c.wormate.io:31886/wormy"
+    }
+
+    
